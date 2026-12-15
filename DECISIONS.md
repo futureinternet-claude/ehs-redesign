@@ -493,3 +493,20 @@ user approves its decisions.
   CreditCard, GoogleLogo, Printer). No 3.0 icon instances remain on E-Services.
 - Book Appointment 479:10072: From / To are now Aegov-Datepicker (single) instead of Aegov-Input
   with a calendar icon.
+
+### Pre-University Fitness Screening (approved 2026-12-15)
+- Source: references/pre-university.md (old frames 1000:7558, 1003:9567, 1010:8514). Third row
+  on E-Services: Application 497:15587, Review 497:16734, Payment 497:17539, Payment receipt
+  497:18182. Same page frame as Residency; step 1 description "Medical history and appointment
+  details" [new wording]; Information = source info text.
+- Application: all Yes / No questions are Aegov-Radio pairs (Yes | No, none selected) instead of
+  the source selects (user's choice, 2026-12-15); "If yes, please select at least one" sits next
+  to the surgical history question it depends on; Date = Aegov-Datepicker; pledge = Aegov-Checkbox
+  with the label set to wrap (text Fill + Height). The designer note inside the source pledge
+  text is left out.
+- Review: Medical History, Allergies and Appointment Details as three Review summary boxes; fee
+  tables, grey box (+ MOHAP fees AED 10) and the AED 265.00 callout kept as in source. Facility
+  row labelled "Medical Facility" (source sic "Allergic to food"); "yes" shown as "Yes".
+- Open for the client: 265.00 AED total vs 5 + 250 + 10 MOHAP and the 5.03 fee tables; source
+  breadcrumb "Apply for Health Card" on the review; pledge designer note; receipt sample line.
+- Payment and receipt = copies of the Residency screens.
