@@ -539,3 +539,26 @@ user approves its decisions.
   brand colour) and its Review summary box (user's design on Pre-University / Review). Applied to
   the Residency review (Application Details title added) and the Pre-Employment review groups.
 - Fix: Pre-University review blocks that ran 180 px past the form column now fill the column.
+
+### HCR Health Card, phase 2 (approved 2026-12-15)
+- One row per type below UAE Citizen. GCC Citizen: Application 504:20354, Upload Attachments
+  504:21237, Review 504:21318. People of Determination: Application 504:22645, Upload Attachments
+  504:23474, Review 504:24196. Expatriate: Application 504:24928, Review 504:25653.
+- GCC: Visa Details (Visa type | Passport expiry date; Passport number) replaces Express Health
+  Card; GCC Details (Relationship | GCC citizen name; GCC passport | GCC nationality) replaces UAE
+  Citizen Details; attachments = the UAE ten (as in source; client to confirm).
+- People of Determination: Request, Visa Details, Application Details; Back | Proceed; six
+  attachments; review = Application Details, Visa Details, Attachments.
+- Expatriate: same form as People of Determination with a 3-step rail (4th Timeline step
+  hidden); review without attachments.
+- Payment shared: UAE Citizen payment frames renamed `HCR / Payment` 498:21976 and
+  `HCR / Payment receipt` 498:22682; all four reviews link there; receipt Back goes to the chooser.
+  Each chooser card's Apply opens its own Application.
+- New wording: "Enter passport number" (source used the Emirates ID format), "Enter GCC citizen
+  name" (source "Enter your full name in arabic"), "Enter your GCC passport"; Expatriate step 1
+  button "Proceed" (source "Proceed to payment").
+- Attachment labels wrap inside their column (label and text set to Fill) on all upload screens.
+
+### E-Services heading colour (user's request, 2026-12-15)
+- Every Section title and Group title on E-Services uses Theme/primary/600 (was aeblack/800 or
+  aegold/600). Applies to all new E-Services frames.
