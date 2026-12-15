@@ -448,3 +448,18 @@ user approves its decisions.
 - Frames: Application 463:9380, Review 470:9600, Book Appointment 479:10072, Payment
   480:10765 (overlay 465:12691 has no page bar). Old Container / Welcome bar kept hidden in each
   frame; page frames have itemReverseZIndex on so the open menu sits above the content.
+
+### Payment receipt (approved 2026-12-15)
+- Source: old Residency "paid" 421:27519 + "success" 571:15877 (references/e-services-payment.md).
+- Frame Pre-Employment / Payment receipt 490:11609 (copy of Payment): all 3 steps completed;
+  status badge Under Process (Pattern / Status badge has no "Submitted").
+- Success shown inline as Aegov-Callout success ("Success" + the source sentence with the
+  reference number) instead of the old modal: stays visible next to the receipt, no extra click.
+- Payment details and Service details in Container / Review summary boxes; "Successful" =
+  Aegov-Badge soft aegreen; Total amount and Amount paid bold; the old green fee box folded
+  into the Service details rows (no new container).
+- Buttons: Back to application (outline) | Receipt print (solid, Printer icon).
+  Prototype: Payment "Pay Now" -> receipt; Back to application -> form 463:9380.
+- Values are the old Residency sample (service description, 5.00 AED): box named
+  "(sample values)"; replace with the real Pre-Employment fee and description when supplied.
+- Meant as the shared payment result screen for all paid E-Services.
