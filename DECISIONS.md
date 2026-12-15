@@ -581,3 +581,21 @@ user approves its decisions.
 - Every flow starting point on E-Services is named "<Service> <n>. <Screen>" (e.g. "Residency Visa
   1. Application", "HCR 0. Choose health card") and listed in flow order. Clones copy the
   "Flow 1" start: rename it in the same script when a frame is cloned.
+
+### Medical Complaint (approved 2026-12-15)
+- Source: references/medical-complaint.md (old frames 841:6643 form, 847:9822 review; no fee,
+  no screen after Submit). New row on E-Services: Application 511:27513, Review 511:31263,
+  Complaint submitted 511:32012 (added at the user's request).
+- Application: from the Embassy form; 2-step rail (third Timeline step hidden), Information
+  panel hidden (none in source). Sections Application Details, Patient Details, Facility
+  Information (Complaint details = Aegov-Textarea), Documents (Comments = Aegov-Textarea; Upload
+  document hint lines + dropzone). Proceed.
+- Review: Category groups Patient Details, Facility Information, Documents; Back | Submit; no fee
+  box or terms.
+- Complaint submitted: from the Embassy receipt; success callout, Complaint details (Reference
+  number, Service, Date, Status = Pattern / Status badge "Under Process", also under the title);
+  both rail steps completed; Back to application only.
+- New wording: "Sample complaint details", "Sample comments" (source Lorem ipsum); the whole
+  Complaint submitted screen ("Your complaint has been submitted successfully. Your reference
+  number is MC150426001.", row labels, sample reference).
+- Flow starts: Medical Complaint 1. Application, 2. Review Application, 3. Complaint submitted.
