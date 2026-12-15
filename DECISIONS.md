@@ -434,3 +434,17 @@ user approves its decisions.
 - Left out, open for the client: "Preferred are [area] for screening" and "Preferred centers"
   inside Card Details (the centre or appointment is chosen on step 1).
 - Fix: the left column of Review and Payment was fixed at 10 px high; now hugs.
+
+### E-Services portal bar (approved 2026-12-15)
+- Every E-Services page = full site header (Aegov-Header, set by the user) + `Pattern / Portal bar`
+  485:13605 instead of the old two-row blue welcome bar (Welcome / name, My Favorites, My
+  Profile, Notifications, Logout + Services, My applications, Switch user, Other).
+- One row, primary/600 (user's choice over the proposed primary/50), spacing-3 top and bottom
+  (81 high): left Services, My applications, Other (Aegov-Navbar-Item, submenu); right My
+  Favorites and Notifications icon buttons (count badge "3" = sample), account trigger (avatar,
+  Welcome, name). Account menu (Open state): Welcome / name, My Profile, Switch user, Logout.
+  Switch user moved from the nav row into the account menu; all labels kept.
+- Bar text and icons are whitely/50 overrides on library instances (no on-dark variant).
+- Frames: Application 463:9380, Review 470:9600, Book Appointment 479:10072, Payment
+  480:10765 (overlay 465:12691 has no page bar). Old Container / Welcome bar kept hidden in each
+  frame; page frames have itemReverseZIndex on so the open menu sits above the content.

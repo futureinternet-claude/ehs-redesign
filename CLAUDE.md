@@ -83,6 +83,7 @@ these unless asked.
 | `Pattern / Data table row` | component set | Local Components (Tables & status) | 460:13127 | Type = Header / Row; 9 fixed columns (170, 200, 160, 150, 140, 130, 130, 240, 120) + spacing-6 sides = 1488; Row text props Application No., Applicant Name, Application Date, Date of birth, Category, Column 6, Column 7; exposed Status (Pattern / Status badge) and Action link (Aegov-Link "View Details") | Pattern / Data table |
 | `Pattern / Data table` | component (custom container) | Local Components (Tables & status) | 461:12923 | whitely/50, aeblack/200 border, radius-xl; header + 4 rows + footer ("Showing 1-10 of 174 results" + Aegov-Pagination sm, First/Last on). DLS 4.0 has no table; client "missing components" item | E-Services |
 | `Pattern / Congratulations banner` | component set | Local Components (Banners & navigation) | 461:13476 | Variant = Boy (seablue/100) / Girl (camel/100); radius-2xl, spacing-6; 120 px grey illustration placeholder (client SVGs CongratulationBoy/Girl); Heading text prop | Birth and Death |
+| `Pattern / Portal bar` | component set (interactive) | Local Components (Banners & navigation) | 485:13605 | Account menu = Closed (485:13379) / Open (485:13472); User name text prop; 1536 wide, primary/600 band (primary/700 bottom border), EHSblue mode set; bar text and icons overridden to whitely/50 (library nav items and buttons have no on-dark variant); open trigger = primary/700; left Aegov-Navbar-Item (Services, My applications, Other, submenu on); right My Favorites + Notifications (Aegov-Button link, icon shape; Aegov-Badge solid aered "3" = sample count), account trigger (Aegov-Avatar, Welcome, user name, CaretDown). Open = `Container / Account menu` (Mega menu panel style) with header, My Profile, Switch user, Logout (Aegov-Navbar-Item with icons). Trigger click = Change to the other state, Dissolve 150 ms. Page frames using it need `itemReverseZIndex` on so the menu sits above content | E-Services 463:9380, 470:9600, 479:10072, 480:10765 |
 
 In-frame containers (not components): `Container / Stacked deck panel` (Prevention
 section), `Container / Facility map` (Facilities section). Home v2 Services 197:5346:
@@ -92,7 +93,7 @@ spacing-6, custom shadow kept by the user's choice),
 text), `Container / Need help` 198:5577 (aegreen/700, white text).
 
 E-Services in-frame containers (Pre-Employment 463:9380 / 470:9600): `Container / Welcome bar`
-(primary/600), `Container / Centres list` and `Container / Review summary` (Results panel style:
+(primary/600; replaced by `Pattern / Portal bar`, kept hidden), `Container / Centres list` and `Container / Review summary` (Results panel style:
 whitely/50, aeblack/200 border, radius-2xl), `Container / Modal dialog` (on the Aegov-Modal backdrop).
 
 E-Services step indicator: no local component; use the library Aegov-Timeline (vertical, as the
@@ -112,7 +113,8 @@ rebuilt (234:7148, 234:7149) and the 9 V1 cards re-filled with live text. Add ex
 
 ## Local Components sections (since 2026-11-24)
 Every component lives inside a labelled Figma Section on `Local Components`; nothing loose:
-- `Banners & navigation` 258:8278: sub-page-banner, Pattern / Mega menu, Pattern / Congratulations banner
+- `Banners & navigation` 258:8278: sub-page-banner, Pattern / Mega menu, Pattern / Congratulations banner,
+  Pattern / Portal bar
 - `Cards` 258:8279: Card Pattern, Pattern (Initiative image card), Pattern / Deck card,
   Pattern / Facility details card
 - `Rows & list items` 258:8280: Pattern / Service row, Pattern / Facility hours row,
