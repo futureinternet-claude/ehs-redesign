@@ -43,6 +43,7 @@ Redesign the Emirates Health Services (EHS) website (https://www.ehs.gov.ae/) fr
 | 8 | About detail (content page) | https://www.ehs.gov.ae/en/about-us/ehs-strategy/ | https://www.ehs.gov.ae/ar/about-us/ehs-strategy/ | 3 |
 | 9 | Open data / policy detail | https://www.ehs.gov.ae/en/open-data/open-data-policy | https://www.ehs.gov.ae/ar/open-data/open-data-policy | 4 |
 | 10 | Contact | https://www.ehs.gov.ae/en/contact-us | https://www.ehs.gov.ae/ar/contact-us | 4 |
+| 11 | E-Services (step-by-step service forms; source = old Figma designs, not live URLs) | Figma `cP8rILvFGaM9KcweMigR9G` + Birth and Death `neVm0OujjtCLe5SE2gig2N`; built on page `E-Services` 453:8945 | — | 1 (current) |
 
 Other About detail pages (same template as #8, only to check content variations):
 - https://www.ehs.gov.ae/en/about-us/organization-structure
@@ -78,6 +79,10 @@ these unless asked.
 | `Pattern / Facility finder` | component set (interactive) | Local Components (Interactive sections) | 292:11920 | View = All (292:11178) / Dubai / Sharjah / Ajman / Ras Al Khaimah / Umm Al Quwain / Fujairah / Near me - Asking (292:11921) / Near me - Found (292:11989) / Near me - Off (292:12056); 1464 wide: `Filter row` (Aegov-Tab pill row of 7 + Aegov-Button soft "Centres near me" [new wording] with Crosshair, solid when active), `Location callout` (Aegov-Callout info / success / warning, near-me views only), `Facilities layout` (4 `Pattern / Facility selector item`, `Container / Facility map` placeholder map + pin + `Pattern / Facility details card`). Found adds sample distances and `Container / You are here` (primary/600 dot + Aegov-Badge). Tab click = that View; near-me button = Asking (or All when active); Asking actions Turn on location = Found, Not now = Off; Dissolve 200 ms ease out. Content: references/home-facilities-by-emirate.md | Home v2 288:11107 (instance 292:13122 in section 292:13104) |
 | `Pattern / Facility card finder` | component set (interactive) | Local Components (Interactive sections) | 310:13535 | Same 10 Views as `Pattern / Facility finder` (All 310:11484 … Near me - Found 310:13137); same Filter row + Location callout; content = `Cards row` of 4 `Card Pattern` Facility card instances (348 wide, slot filled per instance: title, icon rows FirstAid = Facility Type, Clock = Working Hours, MapPin = Location; footer View Details link + "Get Directions" [new wording] Aegov-Button outline sm with MapPin, label typed on the instance because the sm variant's text is not bound). Equal heights: inner Aegov-Card and its `content` set to Fill, card height = tallest in the row. Found = sample distances in Location. Same prototype as the finder. Content: references/home-facilities-by-emirate.md | Home frame 304:17505 (named " "), section Health Care Facilities 304:17699 (instance 311:8946) |
 | `Pattern / Facility hours row` | component set | Local Components | 205:7125 | Divider = Yes / No; Name, Type · location, Hours; `Container / Hours track` (aeblack/100 track, primary/600 open segment; set the open range with the track's left/right padding = closed hours, because Aegov-Range's fill cannot be moved in an instance); Directions button, View Details link | Home (Facilities) |
+| `Pattern / Status badge` | component set | Local Components (Tables & status) | 460:13080 | Status = 16 application statuses (Not Completed … Unfit), each an Aegov-Badge soft sm. Colour groups: success aegreen, error aered, waiting camel (aegold = brand blue in EHSblue, so not used), in progress seablue, action primary, neutral slate / aeblack | E-Services tables, dashboards |
+| `Pattern / Data table row` | component set | Local Components (Tables & status) | 460:13127 | Type = Header / Row; 9 fixed columns (170, 200, 160, 150, 140, 130, 130, 240, 120) + spacing-6 sides = 1488; Row text props Application No., Applicant Name, Application Date, Date of birth, Category, Column 6, Column 7; exposed Status (Pattern / Status badge) and Action link (Aegov-Link "View Details") | Pattern / Data table |
+| `Pattern / Data table` | component (custom container) | Local Components (Tables & status) | 461:12923 | whitely/50, aeblack/200 border, radius-xl; header + 4 rows + footer ("Showing 1-10 of 174 results" + Aegov-Pagination sm, First/Last on). DLS 4.0 has no table; client "missing components" item | E-Services |
+| `Pattern / Congratulations banner` | component set | Local Components (Banners & navigation) | 461:13476 | Variant = Boy (seablue/100) / Girl (camel/100); radius-2xl, spacing-6; 120 px grey illustration placeholder (client SVGs CongratulationBoy/Girl); Heading text prop | Birth and Death |
 
 In-frame containers (not components): `Container / Stacked deck panel` (Prevention
 section), `Container / Facility map` (Facilities section). Home v2 Services 197:5346:
@@ -85,6 +90,9 @@ section), `Container / Facility map` (Facilities section). Home v2 Services 197:
 spacing-6, custom shadow kept by the user's choice),
 `Container / Gradient panel (Find a doctor)` 197:5367 (now solid primary/600, white
 text), `Container / Need help` 198:5577 (aegreen/700, white text).
+
+E-Services step indicator: no local component; use the library Aegov-Timeline (vertical, as the
+old designs' left step rail), one step active and earlier steps completed.
 
 Aegov-Card: use it only when the user asks for it. Boxes in a design are plain
 containers (`Container / <Name>`, values bound to DLS variables), not Aegov-Card.
@@ -100,12 +108,14 @@ rebuilt (234:7148, 234:7149) and the 9 V1 cards re-filled with live text. Add ex
 
 ## Local Components sections (since 2026-11-24)
 Every component lives inside a labelled Figma Section on `Local Components`; nothing loose:
-- `Banners & navigation` 258:8278: sub-page-banner, Pattern / Mega menu
+- `Banners & navigation` 258:8278: sub-page-banner, Pattern / Mega menu, Pattern / Congratulations banner
 - `Cards` 258:8279: Card Pattern, Pattern (Initiative image card), Pattern / Deck card,
   Pattern / Facility details card
 - `Rows & list items` 258:8280: Pattern / Service row, Pattern / Facility hours row,
   Pattern / Facility selector item
 - `Filters` 258:8281: the 4 Pattern / Filter group sets
+- `Tables & status` 460:12879 (added 2026-12-15 for E-Services): Pattern / Status badge,
+  Pattern / Data table row, Pattern / Data table
 - `Interactive sections` 258:8282: Pattern / Open Data deck, Pattern / Our Updates
   carousel, Pattern / Initiative slider, Pattern / Service results,
   Pattern / Service category tabs, Pattern / Facility finder, Pattern / Facility card finder

@@ -363,3 +363,26 @@ user approves its decisions.
   "Generation 04" -> "Generation 4", verb forms in the commitments list).
 - Banner fix: all `sub-page-banner` variants were stuck at a fixed 120 height (after the
   set was made); restored to hug content (Centered 270, Search 334).
+
+## E-Services (new template 11: step-by-step service forms)
+- Source: the old design file `cP8rILvFGaM9KcweMigR9G` (inventory in
+  references/e-services-old-inventory.md); same flows, rebuilt with DLS 4.0 components on
+  page `E-Services` 453:8945. Client V4 requirements: references/e-services-client-requirements.md.
+- 2026-12-15, user: Birth and Death System: no new role screens (Hospital User, PMD Admin);
+  follow what the current E-Services design has.
+- 2026-12-15, user: TDRA evidence work (research, personas, empathy maps, journeys,
+  wireframes) is out of scope. Accessibility is covered by building on DLS 4.0 components
+  (WCAG AA), checked in qa-check.
+- 2026-12-15, user: E-Services in scope (7): 1 HCR Health Card (UAE Citizen, GCC Citizen,
+  Expatriate, People of Determination); 2 Birth and Death Certification (Figma
+  neVm0OujjtCLe5SE2gig2N, page All Services Design 2094:44); 3 Pre-Employment; 4 Pre-University
+  Fitness; 5 Medical Fitness for Embassy; 6 Medical Complaint; 7 Examination Of Medical Fitness
+  For Residency Visa. No missing-components sheet: library components are used directly; local
+  components only for DLS gaps, built first (approved to build 2026-12-15).
+- Gaps built 2026-12-15: Pattern / Status badge, Pattern / Data table row, Pattern / Data table
+  (section Tables & status), Pattern / Congratulations banner. Step indicator = Aegov-Timeline
+  (no local component). Data table sample rows copy the client HTML (incl. its "Table Head" /
+  "Data name" placeholders); statuses shown = Approved, Under Process, Ready to Pay, Rejected.
+- Open: the congratulations illustrations are placeholders (client SVGs too large to place via
+  the API; drop CongratulationBoy.svg / CongratulationGirl.svg in by hand). TDRA audit report
+  not received.
