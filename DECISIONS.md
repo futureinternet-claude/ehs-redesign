@@ -562,3 +562,22 @@ user approves its decisions.
 ### E-Services heading colour (user's request, 2026-12-15)
 - Every Section title and Group title on E-Services uses Theme/primary/600 (was aeblack/800 or
   aegold/600). Applies to all new E-Services frames.
+
+### Medical Fitness for Embassy (approved 2026-12-15)
+- Source: references/embassy.md (old frames 423:2634, 423:5111; no payment frames). New row on
+  E-Services: Application 508:25207, Review 508:26138, Payment 508:26844, Payment receipt
+  508:27479. Copied from the Residency screens (form card, primary/600 headings, 3-step rail).
+- Application: Application Details (purpose | Preferred Area for Screening; Preferred center);
+  Retrieve Applicant Details as Residency; Applicant Details (names; Passport number | Nationality);
+  Contact Details (Mobile | Email; Address; Profile Picture). The source's duplicate Nationality
+  and Address fields are shown once each (user's choice, 2026-12-15).
+- Review: Application Details (9 source rows); Fee Details = the source's grey box only (no fee
+  tables), MOHAP fees shown once (source repeats it); AED 265.00 callout; terms; Back | Proceed to
+  payment.
+- Open for the client: "Profession" in the review has no form field; review lacks name, passport
+  and purpose; 265.00 total vs listed fees.
+
+### Prototype flow names (2026-12-15)
+- Every flow starting point on E-Services is named "<Service> <n>. <Screen>" (e.g. "Residency Visa
+  1. Application", "HCR 0. Choose health card") and listed in flow order. Clones copy the
+  "Flow 1" start: rename it in the same script when a frame is cloned.
