@@ -510,3 +510,32 @@ user approves its decisions.
 - Open for the client: 265.00 AED total vs 5 + 250 + 10 MOHAP and the 5.03 fee tables; source
   breadcrumb "Apply for Health Card" on the review; pledge designer note; receipt sample line.
 - Payment and receipt = copies of the Residency screens.
+
+### HCR Health Card, phase 1 (approved 2026-12-15)
+- Source: references/hcr-health-card.md. New row on E-Services: Choose health card 498:23366,
+  UAE Citizen Application 498:18270, Upload Attachments 498:19427, Review 498:21152, Payment
+  498:21976, Payment receipt 498:22682.
+- Chooser: 4 Card Pattern Service cards (UAE National, GCC National, Expatriate, People of
+  Determination Health Card; client names), body "Code 80246002" + "Description to be supplied by
+  the client." (client copy is Lorem), link "Apply", share button hidden, status line hidden.
+  Heading "Select the health card you want to apply for" [new wording].
+- 4-step rail = a fresh Aegov-Timeline (vertical base has 4 steps; the copied 3-step instance
+  cannot take a 4th): Application details / Upload Attachments / Review Application / Payment,
+  descriptions [new wording].
+- Application: source sections; step 1 button "Proceed" (source "Proceed to payment" led to the
+  attachments step); "canapply" fixed to "can apply".
+- Attachments: 10 documents, 2 per row, label + hint in a `header` frame and the group set to
+  Space between, so dropzones line up even under the long marriage-certificate label.
+- Review: Application Details, EIDA Details and Attachments (source titled it "EIDA Details")
+  groups; fee block as in source.
+- Phase 2 (GCC, Expatriate, People of Determination: differing screens only) not started.
+
+### E-Services form card and review groups (user's design, rolled out 2026-12-15)
+- Form screens (applications, Book Appointment, Upload Attachments, Payment): `column / Form` is a
+  card: whitely/50 fill, whitely/400 border inside, radius-2xl, padding spacing-7, gap spacing-8
+  (user's design on Pre-Employment / Application). Reviews and receipts keep no card (their
+  content is already in boxes).
+- Review screens: each group = `Category` (gap spacing-5) with a Group title (EN Body Base Bold,
+  brand colour) and its Review summary box (user's design on Pre-University / Review). Applied to
+  the Residency review (Application Details title added) and the Pre-Employment review groups.
+- Fix: Pre-University review blocks that ran 180 px past the form column now fill the column.
