@@ -485,3 +485,11 @@ user approves its decisions.
   Pre-Employment).
 - Payment = copy of the approved Payment (+ "Select the required payment method", "Google pay");
   receipt = copy of the approved receipt (values are Residency's own).
+
+### E-Services icon and date fix (2026-12-15)
+- Icons taken from the 3.0 "UAE Design System (DLS)" listing were swapped for the Phosphor 4.0
+  sets (Format=Outline, Weight=Regular), same size and colour: Pattern / Portal bar (Heart, Bell,
+  CaretDown, UserCircle, UserSwitch, SignOut) and the E-Services frames (MapPin, CalendarBlank,
+  CreditCard, GoogleLogo, Printer). No 3.0 icon instances remain on E-Services.
+- Book Appointment 479:10072: From / To are now Aegov-Datepicker (single) instead of Aegov-Input
+  with a calendar icon.
