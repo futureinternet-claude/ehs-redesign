@@ -463,3 +463,25 @@ user approves its decisions.
 - Values are the old Residency sample (service description, 5.00 AED): box named
   "(sample values)"; replace with the real Pre-Employment fee and description when supplied.
 - Meant as the shared payment result screen for all paid E-Services.
+
+### Examination Of Medical Fitness For Residency Visa (approved 2026-12-15)
+- Source: references/residency-visa.md (old frames 421:19817, 421:8235, 421:24466; receipt
+  421:27519 / 571:15877). Second row on E-Services: Application 491:12151, Review 493:12781,
+  Payment 493:13563, Payment receipt 493:14206. Same page frame as Pre-Employment (site header,
+  Pattern / Portal bar, 3-step rail; step 1 description "Application and applicant details"
+  [new wording]; Information = the source info box text).
+- Application: Application Details (2 selects); Retrieve Applicant Details (helper text,
+  Emirates ID \ Unified number, Date of birth = Aegov-Datepicker, Gender, Verify applicant
+  outline); Additional Information regrouped (Email | Mobile Number = Aegov-Input-Group "+971";
+  Alternative sponsor contact number; Preferred area | Preferred centers; Profile Picture = label,
+  hint, Aegov-Fileupload-Dropzone). Button Proceed only (as source).
+- Review: 11 summary rows; Fee Details and Bank fees as small tables inside Container / Review
+  summary boxes; the source's Smart Cube / Health Fitness rows and the "AED 265.00" success
+  callout kept as in source (user's choice, 2026-12-15); payment terms checkbox; Back | Proceed
+  to payment. Source values kept verbatim, incl. Bank fees Total "5 AED" and sponsor contact
+  "Patient portal".
+- Open for the client: the 265.00 AED total vs the 5.03 AED fee tables; Bank fees Total amount;
+  sponsor contact sample value; "Preferred area / centers" in Card Details (left out, as on
+  Pre-Employment).
+- Payment = copy of the approved Payment (+ "Select the required payment method", "Google pay");
+  receipt = copy of the approved receipt (values are Residency's own).
