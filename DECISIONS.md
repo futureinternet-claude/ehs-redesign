@@ -386,3 +386,31 @@ user approves its decisions.
 - Open: the congratulations illustrations are placeholders (client SVGs too large to place via
   the API; drop CongratulationBoy.svg / CongratulationGirl.svg in by hand). TDRA audit report
   not received.
+
+### Pre-Employment Fitness Screening (approved 2026-12-15)
+- Source: option B, the current production screen (references/pre-employment.md); the old
+  Figma form (source A) only for sample applicant values and the review layout. Real
+  applicant data in the production image is not copied; Nationality left empty (user).
+- Frames on E-Services 453:8945: Application 463:9380, Add Missing JobTitle (overlay)
+  465:12691, Review Application 470:9600.
+- Layout (user chose this over a 3-column v2 test, which was deleted): portal Aegov-Header
+  (My Applications, Start a New Application), Container / Welcome bar (primary/600, avatar,
+  name, Logout solid neutral-min), H1 + "Application status:" [new wording] + Pattern /
+  Status badge (Not Completed); left rail 360 = vertical Aegov-Timeline form steps
+  (Application details / Review Application / Payment, descriptions [new wording]:
+  "Personal and occupational details", "Check your details before payment", "Pay the
+  service fee") + Information (Aegov-Callout info, production text); main column = form.
+- The New / Paid / Submitted / Completed lifecycle tracker is NOT on the form: those
+  states live on the dashboard as Pattern / Status badge.
+- Buttons: step 1 Cancel (link) + Reset (outline) | Save as Draft (outline) + Proceed
+  (solid; production said "Pay And Submit", moved to the Review step). Review: Back |
+  Pay And Submit. Prototype: Proceed -> Review, Back -> form, "+ Add Missing Job Title"
+  (callout's own outline action) -> overlay; Cancel / Save / close -> close; Dissolve 200 ms.
+- Modal: library Aegov-Modal backdrop with its dialog hidden + Container / Modal dialog
+  (whitely/50, shadow-xl, radius-xl, spacing-6, 600 wide), because Aegov-Modal-Dialog's
+  body is text only. Option for later: add a content slot to the library dialog.
+- Centres list = Container / Centres list (Results panel style), all 7 rows shown, no
+  scroll (clip off rule). Read-only personal fields = Aegov-Input State=Disabled.
+- Open for the client: the 4 Occupational Details callouts (two contradict each other:
+  "contact EHS" vs "Submit an occupation"); recommended keeping only the new one.
+- Next: Payment step screens, shared with Residency Visa.

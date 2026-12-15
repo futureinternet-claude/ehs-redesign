@@ -91,6 +91,10 @@ spacing-6, custom shadow kept by the user's choice),
 `Container / Gradient panel (Find a doctor)` 197:5367 (now solid primary/600, white
 text), `Container / Need help` 198:5577 (aegreen/700, white text).
 
+E-Services in-frame containers (Pre-Employment 463:9380 / 470:9600): `Container / Welcome bar`
+(primary/600), `Container / Centres list` and `Container / Review summary` (Results panel style:
+whitely/50, aeblack/200 border, radius-2xl), `Container / Modal dialog` (on the Aegov-Modal backdrop).
+
 E-Services step indicator: no local component; use the library Aegov-Timeline (vertical, as the
 old designs' left step rail), one step active and earlier steps completed.
 
