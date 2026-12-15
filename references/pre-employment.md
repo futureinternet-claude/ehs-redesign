@@ -87,3 +87,39 @@ Form:
   Please note that these centers operate on a walk-in basis."
 - Declaration (one checkbox, both sentences as in source A)
 - Buttons: Reset, Save as Draft, Pay And Submit, Cancel
+
+## Source C: newer old-file frames (page "Medical Compliants | Pre Employment Fitness Screening" 3157:5313, captured 2026-12-15)
+Frames: Book Appointment 3183:5276, Review 3157:5997, Payment 3157:6388. Left rail = 3 steps
+(Application details / Review Application / Payment) + lorem "Help" box (not copied).
+
+### Book Appointment (3183:5276): the form, with an appointment instead of the walk-in centre list
+- Personal Information adds, after Nationality: "I declare my Pregnancy Status" * with radios
+  "Yes, Pregnant" / "No, Not Pregnant". Then the UAE Pass callout.
+- Occupational Details: as production (Type of employer, Nature of the proposed job, the
+  "If the desired job title…" callout, Organization Name * (sample "490099"), Proposed job
+  title * placeholder "Select proposed job title", "Please click on reset button…" callout).
+- "Schedule Appointment": Emirate * (Select Emirate), Facility * (Select Facility),
+  Resource Name * ("Pre-Employment Resource 1"), From * "01/08/2026", To * "03/08/2026"
+  (date fields).
+- "Select Date & Time" panel: date groups with time chips:
+  03-Aug-2026: 07:00 (selected), 07:15, 07:30
+  04-Aug-2026: 12:00, 12:15, 12:30, 12:45, 01:00, 01:15, 01:30
+  05-Aug-2026: 12:00, 12:15, 12:30, 12:45, 01:00, 01:15, 01:30
+- Declaration (same text). Button: Proceed.
+
+### Review (3157:5997)
+- Three label/value groups: Personal Information (Full Name (ENG), Full Name (AR),
+  Identity Number, Nationality), Occupational Details (Type of employer, Nature of the
+  proposed job, Organization Name, Proposed job title: Arabic category line + English title),
+  List of Examination Centers (Emirate "Dubai", Examination Center "Al Baraha Smart Medical
+  Examination Center for Residency").
+- Buttons: Back, Pay and Submit.
+- Sample values there include a real-looking person/organisation name: not copied.
+
+### Payment (3157:6388)
+- "Payment Method": selectable rows "Card" (card icon), "Google Pay" (G icon).
+- "Card Details": Card Holder Name * (Enter Card Holder Name), Card Number * (Enter Card
+  Number), "Preferred are for screening" * (Select preferred are for screening) [typo for
+  "area" in source], Preferred centers * (Select preferred centers), Month * (Select month),
+  Year * (Select year), CVV * (Enter CVV).
+- Buttons: Back, Pay Now.

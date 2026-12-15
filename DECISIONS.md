@@ -414,3 +414,23 @@ user approves its decisions.
 - Open for the client: the 4 Occupational Details callouts (two contradict each other:
   "contact EHS" vs "Submit an occupation"); recommended keeping only the new one.
 - Next: Payment step screens, shared with Residency Visa.
+
+### Pre-Employment: Book Appointment, Review row, Payment (approved 2026-12-15)
+- Source C (old file page 3157:5313): Book Appointment 3183:5276, Review 3157:5997, Payment
+  3157:6388 (references/pre-employment.md).
+- Book Appointment 479:10072 = copy of the form: "I declare my Pregnancy Status" radios after
+  Nationality; "Schedule Appointment" replaces the centre list and walk-in note (Emirate +
+  Facility selects, Resource Name, From / To as Aegov-Input with CalendarBlank end icon: DLS
+  4.0 has no date picker; "Select Date & Time" in Container / Centres list style, time slots =
+  Aegov-Checkbox-Pill sm, one Checked). The walk-in form 463:9380 stays.
+- Review 470:9600: added "Examination Center" row (Al Baraha Smart Medical Examination Center
+  for Residency). Open: whether the appointment flow needs its own Review rows (Facility,
+  Resource, date and time).
+- Payment 480:10765: steps 1-2 completed, 3 active; status badge Ready to Pay; Payment Method =
+  Aegov-Radio rows (Card checked, Google Pay) with CreditCard / GoogleLogo icons in a
+  Container / Review summary box; Card Details: Card Holder Name, Card Number, Month and Year
+  (Aegov-Select), CVV; Back | Pay Now. Prototype: Review "Pay And Submit" -> Payment, Back ->
+  Review. Pay Now has no target yet (no success screen in source).
+- Left out, open for the client: "Preferred are [area] for screening" and "Preferred centers"
+  inside Card Details (the centre or appointment is chosen on step 1).
+- Fix: the left column of Review and Payment was fixed at 10 px high; now hugs.
