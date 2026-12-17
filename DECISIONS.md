@@ -624,3 +624,36 @@ user approves its decisions.
 ### E-Services step rail (user, 2026-12-17)
 - Every Aegov-Timeline on E-Services is Size lg with step descriptions on. Changing the size
   resets the step numbers: retype them (1..n over visible steps) after any size change.
+
+### Birth and Death: the other 8 services (approved 2026-12-17)
+- Source: references/birth-and-death.md, "All Services Design" 2094:44, one numbered row per
+  service. The user's list repeated the birth names; the last four read as the death services.
+  Each row on E-Services copies the Birth Certificate flow (lg rail with descriptions):
+  - 2 Authenticated Copy of Birth Certificate, 3 Replacement for Lost Birth Certificate:
+    Select certificate, Application Details, Delivery Details, Preview, Pay.
+  - 4 Modification of Birth Certificate Details: Select certificate, Search with QAID number,
+    Birth Certificate Modification, Application Details ("Modify" links), Delivery, Preview
+    (+ "Modify birth certificate details" group), Pay.
+  - 5 Issue of Age Estimation Certificate: Requests (toolbar + Pattern / Data table), Request
+    form, Application Details (attachments Photo, Passport, Other, Other), Delivery, Preview, Pay.
+  - 6 Issue of a Death Certificate: Search, Death Details, Application Details, Delivery,
+    Preview, Pay (5-step rail).
+  - 7 Authenticated Copy of Death Certificate, 8 Replacement of a Death Certificate:
+    Select certificate, Search with QAID number, Application Details, Delivery, Preview, Pay.
+  - 9 Modification of Death Certificate Details: as 4, with deceased rows and attachments
+    (Valid Emirates ID for the applicant *, Other 1, Other 2).
+- Previews: attestation add-on only (Health Card is service 1 only, as in the source).
+- Select screens: Next full width under the select (user's fix, rolled out to every single-Next
+  select/search screen); FAQ block = "Frame 2" (spacing-5) > heading + "Frame 1" (spacing-2-5)
+  > 4 Aegov-Accordion-Items (user's fix, rolled out to every Birth and Death select/search screen).
+- Source notes: row 6 has a single frame; "9> Pay" sits in row 8 and is treated as row 8's Pay;
+  row 2 ends with a second "Deli…" frame, built as Pay.
+- [corrected wording]: death screens copied from birth ones in the source (deceased details used
+  instead); rail "Birth Details" -> "Death Details"; "loginDeath" -> "Death"; "Mohammaf" ->
+  "Mohammad"; rows 7/8 "---" titles; death search uses Deceased Date of Birth.
+- [new wording]: rail descriptions ("Certificate details and number of copies", "Check the death
+  record", "Number of certificates"); "Apply for a death certificate"; Next on the Certificate
+  Modification screens (source has Back only); lorem ipsum attachment hints -> standard hint.
+- Open (user to decide): cut Issue of a Death Certificate to the single row-6 screen?; add
+  payment receipts to the 8 services (the Birth Certificate receipt 513:34159 is hidden; Pay Now
+  is unlinked).

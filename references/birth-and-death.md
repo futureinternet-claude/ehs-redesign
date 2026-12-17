@@ -54,3 +54,76 @@ review / Completed.
 - Typos: "Blth", "Qaid (registration number" (no bracket), "Father Name" twice, Place of birth
   shows a date in Preview, "LIza" vs "Fatema", "loginDeath". Fee examples inconsistent
   (x2 = AED 100 vs 4 + 6 certificates).
+
+## Services 2-9 (captured 2026-12-17)
+All use a 4-step rail: Application Details, Delivery Details, Preview, Pay (service 6 uses the
+5-step rail of flow 1). Delivery and Pay are the same as flow 1 (Delivery adds the subtitle
+"Choose how you would like your certificate to be delivered" in service 2). Preview Add ons
+= "Apply for attestation" only (no Health Card) in services 2-9.
+
+### Select screen (services 2, 3, 4, 7, 8, 9)
+Title = service name; "Select a birth certificate to reissue a copy" (death services: "Select a
+death certificate to reissue a copy"; service 9 says birth, sic) with a Select ("Select") and
+button "Next"; collapsed "Search with QAID number" (inside: Registration (Qaid) Number
+B/AJ/000049/2024; Mother Date Of Birth | Father Date of Birth, DD-MM-YYYY, "Or"; Search;
+result: Qaid (registration number, Baby name Ahmad, Date of birth 13/11/2024 12:00:00 Am, Status
+Submitted, "Request for Authenticated Birth Certificate Copy", "Request"); "Frequently Asked
+Questions": What are the key EHS regulations in the UAE? / What are the employer's
+responsibilities under EHS laws? / How can businesses comply with environmental regulations? /
+How can companies improve occupational health and safety? (answers Lorem ipsum).
+Source titles: 3 and 4 select screens say "Issue of a Replacement for Lost Birth Certificate";
+8 says "Issue of an Authenticated Copy of Death Certificate"; 9 says "Request Death Certificate
+Modification".
+
+### 2 Authenticated Copy of Birth / 3 Replacement for Lost Birth
+- Application Details: "Details" = flow 1 Preview rows (with Change), then "Select number of
+  certificates" (as flow 1). Preview = flow 1 Preview without Health Card.
+
+### 4 Modification of Birth Certificate Details
+- "BIRTH CERTIFICATE MODIFICATION" (2137:29620): Application Number: B00614600049;
+  Registration (Qald, sic) Number B/AJ/000049/2024; Status Notification Submitted; table
+  Attributes | Current Value | New Value | Action (Add, Select; محمد / Mohammad; Abdul Kader ->
+  Abdul / Kader); Back.
+- Application Details: "Details from the certificate": Qaid B/DU/000109/2024; Father name (AR)
+  عمر / حمدان; Father name (EN) Umer; Father nationality Antigua and Barbuda; Mother name (AR)
+  عمر / حمدان; Mother name (EN) Umer; Baby name (AR) عمر / حمدان; Baby name (EN) Umer (each
+  "Current Value" + "Modify"); Baby gender Male; Baby date of birth 11/13/2024 12:00:00 AM;
+  then Select number of certificates.
+- Preview: Certificate Details (Qaid, Gender Male, Date of birth); "Modify birth certificate
+  details": Father name (AR) Mohammaf (sic) + Change; Number of certificates; Add ons.
+
+### 5 Issue of Age Estimation Certificate
+- List (2143:5276): "Issue of age estimation certificate"; Search, Filter, Add; table
+  Registration (Qaid) Number | Person Name | Date of Birth | Nationality | Status | Transaction
+  Date | ACTIONS.
+- Request (2143:5519): "Age estimation certificate request"; Application details "Enter your
+  child's name in English and Arabic": Arabic name | Name; Gender | Nationality (Select); Birth
+  Place | Submitted place; Mobile Number * (+971) | Email* ("Enter your email").
+- Details (2143:6584): "Details from the Certificate" (flow 1 rows with Change); Attachments
+  (4007:21355: Photo, Passport, Other, Other; descriptions Lorem ipsum; "Upload A file / Choose
+  File / No file Chosen"); Select number of certificates.
+
+### 6 Issue of a Death Certificate
+- Search (4004:4216): "New death certificate": Registration (Qaid) Number B/AJ/000049/2024 |
+  Deceased Date of Birth DD-MM-YYYY; Search.
+- Step 1 (rail label "Birth Details", sic): Deceased Name (AR) (value shows a Qaid, sic);
+  Deceased Name (EN) Omar Hussam; Qaid B/DU/000109/2024; Nationality Jordan; Date of Death
+  16/12/2024 6:00:00 AM; Gender Male; Religion Islam; Place of Death Medical Institute
+  (Hospital); Age 24; "What to do if the above details are incorrect".
+- Application details: source repeats the baby's-name fields (sic) + number of certificates.
+- Preview: Certificate Details (Qaid, Gender, Date of birth); number; Add ons.
+
+### 7 Authenticated Copy of Death / 8 Replacement of a Death Certificate (sic "loginDeath")
+- Application Details: "Details from the certificate": Deceased Name (EN) (value shows a Qaid,
+  sic); Deceased Name (AR) عمر; Gender Male; Qaid D/AJ/000009/2024; Date of Death 30/10/2024
+  12:00:00 AM; Place Of death Medical Institute (Hospital); Select number of certificates (7:
+  values 01 / 01, hint "AED 50 Per certificate").
+- Preview: copies service 4's Preview (birth modification rows, sic).
+
+### 9 Modification of Death Certificate Details (source frame names say Birth, sic)
+- Application Details: "Details from the certificate" with Modify: Deceased name (AR) عمر /
+  حمدان; Deceased name (EN) Umer; Deceased date of birth 11/25/1989 12:00:00 AM; Deceased religion
+  Muslim; Deceased nationality (garbled sample); Deceased emirates Ajman; Deceased date of death
+  10/30/2024 12:00:00 AM; Deceased gender Male; Deceased marital status Single; Attachments (Valid
+  Emirates ID for the applicant *, Other 1, Other 2; standard hint + dropzone); Select number of
+  certificates. Preview copies service 4's (sic).
