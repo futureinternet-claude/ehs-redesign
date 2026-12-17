@@ -656,5 +656,5 @@ user approves its decisions.
   Modification screens (source has Back only); lorem ipsum attachment hints -> standard hint.
 - Issue of a Death Certificate keeps all 6 screens, not cut to the single row-6 frame (user,
   2026-12-17: "keep 6").
-- Open (user to decide): add payment receipts to the 8 services (the Birth Certificate receipt
-  513:34159 is hidden; Pay Now is unlinked).
+- No payment receipts for the 8 services: kept as the reference design has them, Pay Now
+  unlinked; the hidden Birth Certificate receipt 513:34159 stays as it is (user, 2026-12-17).
