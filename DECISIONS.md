@@ -654,6 +654,7 @@ user approves its decisions.
 - [new wording]: rail descriptions ("Certificate details and number of copies", "Check the death
   record", "Number of certificates"); "Apply for a death certificate"; Next on the Certificate
   Modification screens (source has Back only); lorem ipsum attachment hints -> standard hint.
-- Open (user to decide): cut Issue of a Death Certificate to the single row-6 screen?; add
-  payment receipts to the 8 services (the Birth Certificate receipt 513:34159 is hidden; Pay Now
-  is unlinked).
+- Issue of a Death Certificate keeps all 6 screens, not cut to the single row-6 frame (user,
+  2026-12-17: "keep 6").
+- Open (user to decide): add payment receipts to the 8 services (the Birth Certificate receipt
+  513:34159 is hidden; Pay Now is unlinked).
