@@ -599,3 +599,28 @@ user approves its decisions.
   Complaint submitted screen ("Your complaint has been submitted successfully. Your reference
   number is MC150426001.", row labels, sample reference).
 - Flow starts: Medical Complaint 1. Application, 2. Review Application, 3. Complaint submitted.
+
+### Birth and Death: Issue of a Birth Certificate (approved 2026-12-17)
+- Source: references/birth-and-death.md (file neVm0OujjtCLe5SE2gig2N, flow 1). New row on
+  E-Services: All Requests 513:29150, Birth Details 513:30027, Application Details 513:30888,
+  Delivery Details 513:31740, Preview 513:32576, Pay 513:33421, Payment receipt 513:34159.
+- 5-step rail = two stacked Aegov-Timeline instances (steps 1-4, then step 5 with steps 2-4
+  hidden), because the library Timeline holds 4 steps. Step numbers typed on the instance.
+- Birth Details: Review summary box + Aegov-Accordion-Item "What to do if the above details are
+  incorrect" (collapsed; source content is Lorem ipsum). Delivery: `Container / Delivery option`
+  boxes (Aegov-Radio, Aegov-Badge "fastest option"); selected = primary/600 2 px border. Preview
+  Add ons: `Container / Add on` boxes (Aegov-Checkbox); add-on images placed by the user.
+  "Change" = Aegov-Button link sm, label typed on the instance (sm text not bound).
+- Pay keeps the approved "Pay Now"; receipt = approved receipt + Pattern / Congratulations
+  banner (Boy) + callout "Your payment was processed successfully. Thank you!".
+- [corrected wording]: "Issue of a Birth Certificate" (source "Blth"); "Qaid (registration
+  number)" bracket; "Father's nationality" (source repeated "Father Name"); "Number of Arabic /
+  English certificates" (source "Number Of … certification"); Place of birth "Hospital" in
+  Preview (source showed a date); Mother Name "Fatema" on both screens (source also "LIza").
+- [new wording]: headings "Search results", "Delivery address"; full stop in the delivery-fee
+  line; rail descriptions "Check your child's birth record", "Baby's name and number of
+  certificates", "Self pickup or delivery address", "Check your application before payment".
+
+### E-Services step rail (user, 2026-12-17)
+- Every Aegov-Timeline on E-Services is Size lg with step descriptions on. Changing the size
+  resets the step numbers: retype them (1..n over visible steps) after any size change.
